@@ -1,0 +1,28 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.quire.reader.app-mergeDebugResources-58:/values-night-v8/values-night-v8.xml",
+            "map": [
+                {
+                    "source": "/home/yeager/Public/Quire/app/src/main/res/values-night/themes.xml",
+                    "from": {
+                        "startLines": "2,10",
+                        "startColumns": "4,4",
+                        "startOffsets": "102,561",
+                        "endLines": "8,10",
+                        "endColumns": "12,60",
+                        "endOffsets": "555,617"
+                    },
+                    "to": {
+                        "startLines": "2,9",
+                        "startColumns": "4,4",
+                        "startOffsets": "100,556",
+                        "endLines": "8,9",
+                        "endColumns": "12,59",
+                        "endOffsets": "551,611"
+                    }
+                }
+            ]
+        }
+    ]
+}

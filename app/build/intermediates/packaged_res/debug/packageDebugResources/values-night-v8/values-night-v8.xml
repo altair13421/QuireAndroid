@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <style name="Theme.Quire" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/oled_surface</item>
+        <item name="android:statusBarColor">@color/oled_surface</item>
+        <item name="android:navigationBarColor">@color/oled_surface</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" ns1:targetApi="27">false</item>
+    </style>
+    <style name="Theme.Quire.Splash" parent="Theme.Quire"/>
+</resources>

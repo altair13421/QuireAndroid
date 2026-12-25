@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quire</string>
+    <string name="channel_reading">Reading</string>
+    <string name="channel_reading_desc">Continue-reading nudges posted while you\'re in the app.</string>
+    <string name="notif_continue_title">Continue reading</string>
+    <string name="notif_continue_text">Pick up where you left off — page %1$d of %2$d</string>
+    <string name="notif_continue_tap">Tap to resume</string>
+
+    <!-- Home -->
+    <string name="home_title">Quire</string>
+    <string name="home_continue">Continue reading</string>
+    <string name="home_recent">Recent</string>
+    <string name="home_read_next">Up next</string>
+    <string name="home_empty">Your library is empty.\nTap + to import a PDF, EPUB, or CBZ.</string>
+    <string name="home_no_recent">Nothing in flight yet.</string>
+    <string name="home_no_next">Finish something to get a recommendation.</string>
+    <string name="home_reading_for">Reading for</string>
+    <string name="home_page_progress">Page %1$d of %2$d</string>
+    <string name="home_page_progress_unknown">Page %1$d</string>
+
+    <!-- Library -->
+    <string name="library_title">Library</string>
+    <string name="library_import_file">Import file</string>
+    <string name="library_scan_folder">Scan folder</string>
+    <string name="library_search">Search</string>
+    <string name="library_filter_all">All</string>
+    <string name="library_empty">No books. Import one to begin.</string>
+    <string name="library_search_empty">No matches.</string>
+    <string name="library_tag_edit">Tags</string>
+    <string name="library_delete">Delete</string>
+    <string name="library_deleted">Deleted \"%1$s\"</string>
+
+    <!-- Reader -->
+    <string name="reader_loading">Opening book…</string>
+    <string name="reader_failed">Could not open this book.</string>
+    <string name="reader_page_of">Page %1$d / %2$d</string>
+    <string name="reader_chapter">%1$s</string>
+    <string name="reader_toc">Contents</string>
+    <string name="reader_settings">Reader settings</string>
+    <string name="reader_brightness">Brightness</string>
+    <string name="reader_reading_mode">Reading direction</string>
+    <string name="reader_mode_ltr">Left to right</string>
+    <string name="reader_mode_rtl">Right to left (manga)</string>
+    <string name="reader_mode_vertical">Vertical scroll</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">Follow system</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Material You dark</string>
+    <string name="settings_theme_oled">OLED true black</string>
+    <string name="settings_font_size">Font size</string>
+    <string name="settings_font_family">Font family</string>
+    <string name="settings_justification">Text alignment</string>
+    <string name="settings_continue_notify">Continue-reading notification</string>
+    <string name="settings_continue_notify_desc">Show a nudge on app launch when you have an unfinished book.</string>
+    <string name="settings_look_up_metadata">Look up metadata online</string>
+    <string name="settings_look_up_metadata_desc">Pull cover and author from OpenLibrary when importing.</string>
+
+    <string name="action_done">Done</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_open_reader">Open</string>
+    <string name="action_close">Close</string>
+    <string name="action_share">Share</string>
+
+    <string name="duration_minutes">%1$d min</string>
+    <string name="duration_hours">%1$d hr %2$d min</string>
+    <string name="duration_just_now">just now</string>
+    <string name="duration_minutes_ago">%1$d min ago</string>
+    <string name="duration_hours_ago">%1$d hr ago</string>
+    <string name="duration_days_ago">%1$d d ago</string>
+
+    <string name="format_pdf">PDF</string>
+    <string name="format_epub">EPUB</string>
+    <string name="format_cbz">CBZ</string>
+    <string name="format_unknown">—</string>
+
+    <string name="unknown_author">Unknown author</string>
+    <string name="unknown_title">Untitled</string>
+</resources>
